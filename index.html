@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Biweekly<br>Finance<br>Briefing</title>
+    <style>
+        body {
+            background: #F5EBE1;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 40px;
+            color: #1E1928;
+        }
+        img.header-logo {
+            width: 320px;
+            display: block;
+            margin: 0 auto 20px auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .tab {
+            overflow: hidden;
+            margin-bottom: 0;
+        }
+        .tab button {
+            background-color: #ffffff;
+            float: left;
+            border: 1px solid #ccc;
+            border-bottom: none;
+            border-radius: 8px 8px 0 0;
+            outline: none;
+            cursor: pointer;
+            padding: 16px 32px;
+            font-size: 17px;
+            font-weight: bold;
+            color: #555055;
+            transition: 0.3s;
+            min-width: 180px;
+        }
+        .tab button:hover {
+            background-color: #F5EBE1;
+        }
+        .tab button.active {
+            background-color: #F54B1E;
+            color: white;
+        }
+        .tabcontent {
+            display: none;
+            padding: 30px;
+            border: 1px solid #ccc;
+            border-top: none;
+            border-radius: 0 0 12px 12px;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .accordion {
+            background-color: white;
+            color: black;
+            cursor: pointer;
+            padding: 14px;
+            width: 100%;
+            text-align: left;
+            border: none;
+            outline: none;
+            font-size: 1.05em;
+            font-weight: bold;
+            border-bottom: 1px solid #ddd;
+        }
+        .accordion:hover {
+            background-color: #f1f1f1;
+        }
+        .brief {
+            font-size: 0.95em;
+            color: #555055;
+            margin: 4px 0 8px 0;
+            padding-left: 10px;
+        }
+        .panel {
+            padding: 0 18px 8px 18px;
+            background-color: white;
+            display: none;
+            overflow: hidden;
+            border-left: 3px solid #F54B1E;
+            margin-bottom: 10px;
+        }
+        a {
+            color: black;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+        a:hover {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+
+    
+    
+<div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: 20px; margin-bottom: 40px; flex-wrap: wrap;">
+    <div style="flex-grow: 1;">
+        <img src="https://raw.githubusercontent.com/saeyan-kim/BWFB/main/Yanolja_CMYK_Logo_Orange.png" alt="Yanolja Logo" style="height: 36px; margin-bottom: 16px;">
+        <div style="font-size:2.4em; border-left: 8px solid #FF4F6E; padding-left: 16px; color: #333; line-height: 1.2; font-weight: bold;">
+            Biweekly Finance Briefing
+        </div>
+    </div>
+    <div style="font-size: 0.95em; color: #555; text-align: right; min-width: 120px; margin-bottom: 6px; font-family: Georgia, serif;">
+        November 26, 2025
+    </div>
+</div>
+
+    
+
+<div class="tab">
+<button class="tablinks" onclick="openTab(event, 'GAAP')">GAAP</button>
+<button class="tablinks" onclick="openTab(event, 'GAAS')">GAAS</button>
+<button class="tablinks" onclick="openTab(event, 'Tax')">Tax</button>
+<button class="tablinks" onclick="openTab(event, 'D&C')">D&C</button>
+<button class="tablinks" onclick="openTab(event, 'YIFRS')">YIFRS</button>
+<button class="tablinks" onclick="openTab(event, 'Notice')">Notice</button>
+</div>
+
+<div id="GAAP" class="tabcontent">
+<h2>GAAP</h2>
+
+
+<button class="accordion">IFRS 18 영업이익 변화... "MPM이 ‘보완적 역할’ 해야"</button>
+<div class="brief">내년 IFRS 18 도입으로 영업손익 정의가 달라지면서, 기업의 실질적 수익성을 보여줄 '경영진 성과측정치(MPM)'의 역할이 중요하다는 주장이 제기되었습니다.</div>
+<div class="panel">
+<p>이상호 자본시장연구원 연구위원은 '제17회 국제회계포럼'에서 내년 IFRS 18이 도입되면 영업손익이 투자·재무활동을 제외한 잔여적 구조로 바뀌어 일시적 손익이 포함될 가능성이 크다고 설명했습니다. 이로 인해 투자자들이 손익계산서상의 영업이익만으로는 기업의 지속적인 수익성을 판단하기 어려워질 수 있어, 경영진이 별도로 정의하는 성과측정치인 MPM(Management Performance Measures)이 이를 보완하는 중요한 역할을 해야 한다고 강조했습니다. 다만, 중소 상장사는 인력 부족 등으로 MPM 활용에 제약이 있을 수 있어 현행 K-IFRS 영업이익과 유사한 MPM을 제시하는 것이 현실적인 대안으로 제시되었습니다.</p>
+<a href="https://www.fnnews.com/news/202511181136100280" target="_blank">원문 보기</a>
+</div>
+
+<button class="accordion">금감원, 고려아연·영풍 회계감리 연장... ‘1년 제한’ 원칙 발표 후 최초</button>
+<div class="brief">금융감독원이 고려아연과 영풍의 회계처리에 대해 심사에서 감리로 전환하고 조사 기한을 연장하며, 특히 사모펀드 투자 손실 및 충당부채 인식 등 회계기준 적용의 적정성을 집중적으로 들여다보고 있습니다.</p></div>
+<div class="panel">
+<p>금융감독원이 고려아연과 영풍에 대한 회계감리를 1년 제한 원칙을 깨고 이례적으로 연장하기로 결정했습니다. 당국은 고려아연이 사모펀드 '원아시아파트너스' 등에 투자하며 발생한 손실을 제때 재무제표에 반영했는지, 그리고 영풍이 폐기물 처리 비용을 충당부채로 적절히 계상했는지를 집중 점검 중입니다. 이는 비상장 주식 및 부채의 공정가치 평가라는 핵심적인 회계기준 적용 문제를 다루고 있어 시장의 주목을 받고 있습니다.</p>
+<a href="https://biz.chosun.com/stock/market_trend/2025/11/21/U5372MNRVZGBBO6LVXDRQBU3EM/" target="_blank">원문 보기</a>
+</div>
+
+<button class="accordion">회계처리 위반 일양약품, 중징계 불복 '행정소송'</button>
+<div class="brief">일양약품은 고의 분식회계 혐의로 받은 과징금 및 경영진 해임 권고 등 금융당국의 중징계에 불복하여 행정소송을 제기했습니다.</p></div>
+<div class="panel">
+<p>일양약품은 중국 법인을 연결 재무제표에 부당하게 포함시켜 10년간 약 1조 1,497억 원의 수익을 과대 계상한 혐의로 금융위원회로부터 중징계를 받았습니다. 이에 정유석 사장 등 경영진은 과징금 부과와 해임 권고, 직무 정지 처분에 반발하여 집행정지 신청 및 행정소송을 제기했습니다. 회사는 현재 주식 거래가 정지되고 상장적격성 실질심사 대상에 올라 2026년 3월까지 개선 기간을 부여받은 상태로, 소송과 별개로 내부 통제 강화 등 상장 유지를 위한 개선 계획을 이행해야 하는 이중고에 처해 있습니다.</p>
+<a href="https://www.dailymedi.com/news/news_view.php?wr_id=931003" target="_blank">원문 보기</a>
+</div>
+
+
+
+</div>
+
+
+<div id="GAAS" class="tabcontent">
+<h2>GAAS</h2>
+
+
+<button class="accordion">감사품질 및 비감사 용역 독립성 점검 강화</button>
+<div class="brief">회계법인 총매출이 6조 원을 돌파하며 외형적 성장을 이뤘으나, 과도한 수임 경쟁으로 인해 평균 감사보수가 3년 연속 하락함에 따라 금융당국이 감사품질 저하 방지를 위한 점검 강화를 예고했습니다.</p></div>
+<div class="panel">
+<p>금융감독원 분석 결과, 2024사업연도 회계법인 총매출은 증가했으나 감사 부문 매출 증가세는 둔화된 반면 세무와 경영자문 부문은 성장했습니다. 외부감사 수행 실적은 늘어났으나, 평균 감사보수는 2022사업연도 이후 지속적인 하락세를 보였습니다. 금융당국은 감사보수 위주의 경쟁이 감사품질 저하로 이어지지 않도록 투입 시간과 인력 운용을 강조하는 한편, 비감사 용역 수행에 따른 독립성 훼손 여부에 대한 점검을 강화할 계획입니다.</p>
+<a href="https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=207569&menuNo=200218&pageIndex=1" target="_blank">원문 보기</a>
+</div>
+
+<button class="accordion">금융위, 모델솔루션에 과징금…"회계처리 위반"</button>
+<div class="brief">금융위원회는 회계처리 기준을 위반하여 재무제표를 작성 및 공시한 모델솔루션과 관련 임직원 및 감사인에게 과징금 부과와 감사업무 제한 등의 조치를 내렸습니다.</p></div>
+<div class="panel">
+<p>금융위원회는 원자재 매입 회계처리 누락과 유상사급 거래의 회계 오류 등으로 재무제표를 잘못 작성한 모델솔루션에 대해 과징금 1억 9천만 원을 부과하고, 대표이사 및 담당 임원에게도 과징금을 부과했습니다. 모델솔루션은 2022년 원자재 매입 관련 회계처리를 누락한 후 이를 2023년 손익에 잘못 반영하여 자기자본과 당기순이익을 왜곡한 것으로 드러났습니다. 또한, 감사 절차를 소홀히 한 동현회계법인에는 과징금과 손해배상공동기금 추가 적립, 해당 회사에 대한 감사업무 제한 1년 등의 제재가 내려졌습니다.</p>
+<a href="https://view.asiae.co.kr/article/2025111917144380111" target="_blank">원문 보기</a>
+</div>
+
+<button class="accordion">스포츠서울, 회계 부풀리기로 중징계</button>
+<div class="brief">금융위원회 산하 증권선물위원회는 회계 부정으로 재무 상태를 왜곡한 스포츠서울에 대해 감사인지정 3년, 증권 발행 제한 1년 등의 중징계와 함께 전·현직 임원 해임 권고 조치를 의결했습니다.</p></div>
+<div class="panel">
+<p>금융당국의 조사 결과, 스포츠서울은 2017년부터 2019년 1분기까지 실질 소유주의 횡령 사실을 누락하거나 부채를 과소 계상하는 등의 방식으로 회계처리기준을 위반한 것으로 드러났습니다. 이에 따라 증권선물위원회는 스포츠서울에 감사인지정 3년과 증권 발행 제한 1년의 중징계를 내렸으며, 전 대표이사 등 경영진에게는 해임 권고를 결정했습니다. 또한, 해당 감사를 소홀히 한 안세회계법인에는 손해배상공동기금 추가 적립과 해당 기업 감사업무 제한 등의 제재를 부과했습니다.</p>
+<a href="https://biz.chosun.com/stock/stock_general/2025/11/12/XA7PEKNBVBESTKUSYDK5M57MVQ/?utm_source=naver&utm_medium=original&utm_campaign=biz" target="_blank">원문 보기</a>
+</div>
+
+</div>
+
+
+<div id="Tax" class="tabcontent">
+<h2>Tax</h2>
+
+
+<button class="accordion">가상자산 과세 추가 유예 가능성</button>
+<div class="brief">자본시장연구원은 정부의 가상자산 과세 준비가 미흡하여 2027년 시행 예정인 과세가 또다시 유예될 가능성이 높으며, 이를 막기 위해 조속한 과세 인프라 구축과 법적 불확실성 해소가 필요하다고 지적했습니다.</div>
+<div class="panel">
+<p>자본시장연구원은 최근 보고서를 통해 정부의 소득세법 개정안이 가상자산 과세 제도의 기존 문제점을 거의 개선하지 못했다고 비판했습니다. 이대로라면 조세 저항으로 인해 2027년으로 예정된 과세 시행이 또다시 유예되는 초유의 사태가 발생할 수 있다고 경고했습니다. 특히 비거주자 과세나 취득가액 산정 기준 등 여전히 법적 불명확성이 존재하여 또 다른 유예 여론의 빌미가 될 수 있다고 꼬집었습니다. 이에 연구원은 가상자산 이용자가 1천만 명을 넘은 상황에서 제도의 안정적 시행을 위해 과세 공백을 해소하고 구체적인 인프라를 조속히 구축해야 한다고 제언했습니다.</p>
+<a href="https://www.yna.co.kr/view/AKR20251111084700008" target="_blank">원문 보기</a>
+</div>
+
+<button class="accordion">국회서 배당소득·법인세·교육세 본격 논의</button>
+<div class="brief">국회 기획재정위원회 조세소위가 본격 가동되어 배당소득 분리과세, 법인세, 교육세 인상 등의 쟁점 법안 논의를 앞두고 있으며, 11월 말까지 합의되지 않을 경우 배당소득 분리과세 등은 정부 원안대로 상정될 가능성이 있어 여야의 치열한 공방이 예상됩니다.</div>
+<div class="panel">
+<p>국회 기획재정위원회 제2차 조세소위원회가 열려 세법 개정 논의가 본격화되었습니다. 여야는 배당소득 분리과세 최고세율을 25%로 낮추는 방향에는 공감대를 형성했으나, 적용 요건을 두고 이견을 보이고 있으며, 11월 말까지 합의에 실패하면 정부 원안(35%)이 자동 상정될 상황입니다. 또한 이재명 정부의 법인세율 환원(인상) 계획과 금융·보험업 교육세 인상안, 상속세 완화 등도 주요 쟁점으로 떠올라 여야 간 치열한 대립이 예상됩니다.</p>
+<a href="https://www.hankyung.com/article/202511120117i?utm_source=chatgpt.com" target="_blank">원문 보기</a>
+</div>
+
+<button class="accordion">“법인세 90억 내라”는 국세청에 소송 건 필립스… 대법 “계산 다시”</button>
+<div class="brief">국세청이 필립스코리아에 부과한 법인세 90억 원 중 일부가 잘못 계산되었다는 대법원 판결이 나와, 필립스코리아는 납부한 세금의 일부를 돌려받게 되었습니다.</div>
+<div class="panel">
+<p>대법원은 필립스코리아가 남대문세무서장을 상대로 낸 법인세 부과 처분 취소 소송에서 원심을 파기하고 사건을 서울고등법원으로 돌려보냈습니다. 국세청은 필립스코리아가 해외 본사로부터 제품을 비싸게 들여와 이익을 줄였다고 보고 90억 원대 법인세를 부과했으나, 대법원은 의료장비 부문의 비교 대상 선정과 정상 가격 산출이 합리적이라고 판단했습니다. 다만 소형가전 부문에 대한 과세 처분은 정당하다고 보았으나, 일부 잘못된 계산을 바로잡아야 하므로 전체 판결을 파기했습니다. 이로써 필립스코리아는 과다 납부한 법인세 일부를 환급받을 수 있게 될 전망입니다.</p>
+<a href="https://biz.chosun.com/topics/law_firm/2025/11/19/RUQX6W2KFJDVBGIY2UWEZE4W3I/?utm_source=naver&utm_medium=original&utm_campaign=biz" target="_blank">원문 보기</a>
+</div>
+
+
+</div>
+
+
+<div id="D&C" class="tabcontent">
+<h2>D&C</h2>
+
+
+<button class="accordion">"시장 선택이 IPO 성패 갈라… 내부통제 없으면 생존 못 해"</button>
+<div class="brief">기업공개(IPO) 시장에서 성공하기 위해서는 단순한 외형 성장뿐만 아니라 확실한 내부통제 시스템 구축이 필수적이라는 전문가들의 지적이 제기되었습니다.</div>
+<div class="panel">
+<p>자본시장 관련 분석에 따르면, 최근 거래소의 상장 심사 기조가 내부통제와 경영 투명성을 강조하는 방향으로 강화되고 있습니다. 전문가들은 "내부통제 시스템이 미비한 기업은 상장 예비심사 문턱을 넘기 어려울 뿐만 아니라, 상장 후에도 횡령·배임 등 리스크에 노출될 수 있다"고 경고했습니다. 이에 따라 IPO 준비 기업들은 회계 투명성 확보와 내부감사 기구 정비에 사활을 걸고 있습니다.</p>
+<a href="https://v.daum.net/v/20251123182714378" target="_blank">원문 보기</a>
+</div>
+
+<button class="accordion">"이사회 승인 없이 자회사 지원"···DKME, '내부통제 리스크' 직면</button>
+<div class="brief">코스피 상장사 DKME가 이사회 승인 없이 자회사에 약 29억 원의 투자금을 지원한 정황이 포착되어 내부통제 부실 및 경영진 배임 논란에 휩싸였습니다.</div>
+<div class="panel">
+<p>DKME는 자회사 KIB수소에너지에 약 29억 원의 투자금을 집행하는 과정에서 이사회 승인 절차를 누락한 사실이 외부감사인을 통해 드러나 내부통제 리스크에 직면했습니다. 이미 사업 철수가 결의된 건임에도 대표이사가 독단적으로 자금을 집행했다는 의혹이 제기되었으며, 이에 일부 감사위원은 이를 단순 회계 문제가 아닌 경영진 통제 시스템의 실패로 보고 대표이사 해임안 상정을 검토 중입니다. 시장에서는 현재 한국거래소의 상장적격성 실질심사를 받고 있는 DKME의 이번 사안이 심사 결과에 부정적인 영향을 미칠 수 있다고 우려하고 있습니다.</p>
+<a href="https://www.newsway.co.kr/news/view?ud=2025110411164154351" target="_blank">원문 보기</a>
+</div>
+
+<button class="accordion">자본시장 접근성 및 주주권익 제고를 위한 기업공시 개선방안</button>
+<div class="brief">금융위원회는 2026년 5월부터 영문공시 의무 대상을 자산 2조 원 이상 코스피 상장사로 확대하고, 주주총회 표결 결과와 임원 보수의 구체적 내역 공시를 의무화하여 자본시장 접근성과 주주 권익을 강화하기로 했습니다.</div>
+<div class="panel">
+<p>금융위원회는 글로벌 투자자의 자본시장 접근성을 높이기 위해 영문공시 의무 대상 법인을 2026년 5월부터 자산 2조 원 이상 코스피 상장사로 확대하고 공시 기한을 단축합니다. 주주 권익 보호를 위해 주주총회 의안별 찬성률 등 구체적인 표결 결과를 공시하도록 하며, 기업 성과와 임원 보수 간의 관계 및 주식기준보상 내역(스톡옵션 등)을 상세히 공개하도록 개선합니다. 이번 개선방안은 12월 8일까지 규정 변경 예고를 거친 뒤 2026년 상반기 중 시행될 예정이며, 향후 2028년에는 전체 코스피 상장사 등으로 영문공시 의무가 확대될 계획입니다.</p>
+<a href="https://www.fsc.go.kr/po010102/85650?utm_source=chatgpt.com" target="_blank">원문 보기</a>
+</div>
+
+
+</div>
+
+
+<div id="YIFRS" class="tabcontent">
+<h2>YIFRS</h2>
+
+<button class="accordion">내부회계관리제도, 여전히 문서화에만 머물러 있는 이유와 해결 방안</button>
+<div class="brief">내부회계관리제도는 감사 리스크 회피 성향과 초기 관행 등으로 인해 운영 실효성보다 문서화에 치중된 구조적 한계를 보이고 있어, 이를 극복하기 위해 통제 설계의 구조조정과 자동통제 확대 등 운영 중심의 전환이 시급합니다.</div>
+
+<div class="panel">
+  <p>내부회계관리제도는 도입 후 20년 가까이 강화되었으나, 현장에서는 통제가 작동하지 않고 문서만 완벽한 '문서 중심 운영'의 문제가 반복적으로 나타나고 있습니다.</p>
+  <p>이는 감사인이 검증 가능한 문서를 선호하는 구조적 특성과 기업이 운영 리스크보다 문서 리스크를 낮게 판단하는 비대칭적 유인 구조, 그리고 과도한 매뉴얼 통제 의존도 때문입니다.</p>
+  <p>특히 한국 기업은 IT 기반의 자동통제(ITAC) 비중이 낮아 시스템 데이터를 통제 증거로 활용하지 못하고 있으며, 이는 결국 실제 운영 실패와 회계 오류로 이어지고 있습니다.</p>
+  <p>따라서 제도의 실효성을 확보하기 위해서는 중복된 통제를 제거하는 설계의 구조조정, 책임 소재 명확화, 그리고 운영 데이터를 활용하는 자동통제 시스템의 확대가 필수적입니다.</p>
+  <a href="https://dart.fss.or.kr/report/download.do?dcmNo=9754675&flNm=%EB%82%B4%EB%B6%80%ED%9[…]B%B3%B4%EA%B3%A0%EC%84%9C+24.03.14.pdf&utm_source=chatgpt.com" target="_blank">원문 보기</a>
+</div>
+</div>
+
+<div id="Notice" class="tabcontent">
+  <h2>Notice</h2>
+  <p>다음 업데이트는 2주 후 발송됩니다.</p>
+
+    
+</div>
+
+<script>
+function openTab(evt, tabName) {
+    var i, tabcontent, tablinks;
+    tabcontent = document.getElementsByClassName("tabcontent");
+    for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].style.display = "none";
+    }
+    tablinks = document.getElementsByClassName("tablinks");
+    for (i = 0; i < tablinks.length; i++) {
+        tablinks[i].className = tablinks[i].className.replace(" active", "");
+    }
+    document.getElementById(tabName).style.display = "block";
+    evt.currentTarget.className += " active";
+}
+document.addEventListener("DOMContentLoaded", function() {
+    document.getElementsByClassName("tablinks")[0].click();
+    var acc = document.getElementsByClassName("accordion");
+    for (var i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var panel = this.nextElementSibling.nextElementSibling;
+            if (panel.style.display === "block") {
+                panel.style.display = "none";
+            } else {
+                panel.style.display = "block";
+            }
+        });
+    }
+});
+</script>
+
+</body>
+</html>
